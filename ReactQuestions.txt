@@ -1,0 +1,38 @@
+1.pass an object as props in react
+
+2.basic count application
+
+3.basic form validation with useRef to focus
+
+4.fetch data from server using axios or fetch
+
+5.color changing using ref
+
+6.timer using useEffect
+
+7.useMemo 
+
+8.get data from url using useSearchParams
+
+9.simple calculator using useReduce 
+
+10.custom hooks creation
+
+11.useContext and working
+
+12.useCallback and reactMemo
+
+13.child accessing using forwardref and useImperitivehandle.
+
+14.react Lazy
+
+15.state of array(usestate of array)
+
+16.show deatials program with props passing
+
+17.useContext with useReducer.
+
+18.useLayoutEffect auto color changing and text area size adjusting
+
+19.class component
+
