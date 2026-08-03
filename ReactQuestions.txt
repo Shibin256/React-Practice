@@ -36,3 +36,6 @@
 
 19.class component
 
+20.write a program to create circle whenever cursur will move, circle will be moved along with 
+
+21.

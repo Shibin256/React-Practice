@@ -573,3 +573,38 @@ import Timer from './classComponentTimer/Class'
 //     )
 // }
 // export default App
+
+
+
+
+const App = () => {
+    const [state, setState] = useState({ x: 0, y: 0 })
+    const handleState = (e) => {
+        setState({
+            x: e.clientX,
+            y: e.clientY,
+        })
+    }
+    return (
+        <div
+            onMouseMove={handleState}
+            style={{ width: '100vw', height: '100vh', position: 'relative' }}
+        >
+            <div
+                style={{
+                    width: '30px',
+                    height: '30px',
+                    background: 'red',
+                    borderRadius: '50%',
+                    position: 'absolute',
+                    left: state.x,
+                    top: state.y,
+                    transform: 'translate(-50% -50%)',
+                    pointerEvents: 'none'
+                }}
+            />
+        </div>
+    )
+}
+
+export default App
